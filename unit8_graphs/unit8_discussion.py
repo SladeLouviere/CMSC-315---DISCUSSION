@@ -37,7 +37,7 @@ def bfs(graph, start):
     visited = set()
     queue = deque([start])
     result = []
-    
+     
     if start not in graph:
         return result
 

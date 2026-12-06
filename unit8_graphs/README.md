@@ -32,7 +32,7 @@ Your reflection should be approximately 150–200 words and address the followin
 3. Compare BFS and DFS conceptually and describe real-world applications and use cases.
 
 <!-- Relection -->
-While completing this assignment, I learned how graphs are structured using adjacency lists and how BFS traverses a graph using a queue. I also learned the importance of using a set to track visited nodes and prevent duplicate visits. Understanding how dictionaries, lists, sets, and queues work together helped me better understand how different data structures support graph algorithms.
+While completing this assignment, I learned how graphs are structured using adjacency lists and how BFS traverses a graph using a queue. I also learned the importance of using a set to track visited nodes and prevent duplicate visits. Understanding how dictionaries, lists, sets, and queues work together helped me better understand how different data structures support graph algorithms. 
 
 One challenge I encountered was understanding why BFS uses a queue instead of a list or stack and why the visited set needs to be updated when a node is added to the queue. I also encountered a coding error when I used the append() method on a set instead of add(). By reviewing the error messages and correcting my code, I developed a better understanding of Python's data structures.
 
